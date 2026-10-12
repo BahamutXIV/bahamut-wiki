@@ -5,7 +5,8 @@
  * .site-* / .portal-*: Main Page banner and grouped links.
  * .navbox: navigation at the end of an article.
  * Dark mode supports MediaWiki's forced-night setting and automatic OS
- * preference.
+ * preference on skins with native night mode. Legacy Vector's DarkMode
+ * inverts the whole page, so it uses the light colors.
  * Keep custom classes tied to markup used by the wiki.
  */
 
@@ -79,11 +80,11 @@ table tr.bg-header,
 .bg-header { background-color: #dce8f4; color: #0f172a; }
 
 /* Dark-mode content tables. */
-:root.skin-theme-clientpref-night table.xiv-table tr { background-color: #1f2937 !important; color: #e5e7eb !important; }
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.xiv-table tr { background-color: #1f2937 !important; color: #e5e7eb !important; }
 
-:root.skin-theme-clientpref-night table.xiv-table th,
-:root.skin-theme-clientpref-night table tr.bg-header,
-:root.skin-theme-clientpref-night .bg-header { background-color: #263445 !important; color: #e5e7eb !important; }
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.xiv-table th,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table tr.bg-header,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .bg-header { background-color: #263445 !important; color: #e5e7eb !important; }
 
 /* Template:Quest uses infobox-quest for its summary and quest navigation.
  * The summary puts infobox-quest-header / infobox-quest-field on cells;
@@ -495,297 +496,297 @@ table.city-state-card strong { font-size: 120%; }
 
 /* === Dark mode === */
 
-:root.skin-theme-clientpref-night table th.infobox-card-header a:any-link,
-:root.skin-theme-clientpref-night table th.infobox-quest-header a:any-link { color: #cfe6ff; }
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table th.infobox-card-header a:any-link,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table th.infobox-quest-header a:any-link { color: #cfe6ff; }
 
-:root.skin-theme-clientpref-night table.wikitable,
-:root.skin-theme-clientpref-night table.standard {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.wikitable,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.standard {
   background: #1f2937;
   color: #e5e7eb;
   border-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night table.wikitable th,
-:root.skin-theme-clientpref-night table.wikitable td,
-:root.skin-theme-clientpref-night table.standard th,
-:root.skin-theme-clientpref-night table.standard td {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.wikitable th,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.wikitable td,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.standard th,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.standard td {
   border-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night table.wikitable th,
-:root.skin-theme-clientpref-night table.standard th {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.wikitable th,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.standard th {
   background: #1e293b;
 }
 
-:root.skin-theme-clientpref-night table.infobox-quest {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest {
   background: #1f2937;
   color: #e5e7eb;
   border-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night table.infobox-quest th.infobox-quest-header,
-:root.skin-theme-clientpref-night table.infobox-quest tr.infobox-quest-header > th,
-:root.skin-theme-clientpref-night table.infobox-quest tr.infobox-quest-header > td {
-  background: #1e293b;
-  color: #ffffff;
-}
-
-:root.skin-theme-clientpref-night table.infobox-quest th.infobox-quest-header,
-:root.skin-theme-clientpref-night table.infobox-quest td.infobox-quest-field,
-:root.skin-theme-clientpref-night table.infobox-quest tr.infobox-quest-header > th,
-:root.skin-theme-clientpref-night table.infobox-quest tr.infobox-quest-header > td,
-:root.skin-theme-clientpref-night table.infobox-quest tr.infobox-quest-field > th,
-:root.skin-theme-clientpref-night table.infobox-quest tr.infobox-quest-field > td {
-  border-top-color: #4b5563;
-}
-
-:root.skin-theme-clientpref-night table.infobox-card {
-  background: #1f2937;
-  color: #e5e7eb;
-  border-color: #4b5563;
-}
-
-:root.skin-theme-clientpref-night table.infobox-card th.infobox-card-header {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest th.infobox-quest-header,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-header > th,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-header > td {
   background: #1e293b;
   color: #ffffff;
 }
 
-:root.skin-theme-clientpref-night table.infobox-card th.infobox-card-header,
-:root.skin-theme-clientpref-night table.infobox-card td.infobox-card-field {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest th.infobox-quest-header,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest td.infobox-quest-field,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-header > th,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-header > td,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-field > th,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-field > td {
   border-top-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night table.infobox-card td.infobox-card-icon {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-card {
+  background: #1f2937;
+  color: #e5e7eb;
+  border-color: #4b5563;
+}
+
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-card th.infobox-card-header {
+  background: #1e293b;
+  color: #ffffff;
+}
+
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-card th.infobox-card-header,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-card td.infobox-card-field {
+  border-top-color: #4b5563;
+}
+
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-card td.infobox-card-icon {
   background: #111827;
 }
 
-:root.skin-theme-clientpref-night table.infobox-card.infobox-class,
-:root.skin-theme-clientpref-night table.infobox-card.infobox-city-state,
-:root.skin-theme-clientpref-night table.city-state-card {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-card.infobox-class,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-card.infobox-city-state,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.city-state-card {
   background: #1f2937;
   color: #e5e7eb;
   border-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night .infobox-card-title {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .infobox-card-title {
   background: #1e293b;
   color: #e5e7eb;
 }
 
-:root.skin-theme-clientpref-night .infobox-card-title a:any-link { color: #cfe6ff; }
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .infobox-card-title a:any-link { color: #cfe6ff; }
 
-:root.skin-theme-clientpref-night .infobox-card-subtitle,
-:root.skin-theme-clientpref-night .infobox-card-guilds {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .infobox-card-subtitle,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .infobox-card-guilds {
   background: #1f2937;
   color: #e5e7eb;
 }
 
-:root.skin-theme-clientpref-night .infobox-card-section,
-:root.skin-theme-clientpref-night table.city-state-card td {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .infobox-card-section,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.city-state-card td {
   background: #263445;
   color: #e5e7eb;
   border-top-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night table.infobox-card td.infobox-card-image,
-:root.skin-theme-clientpref-night table.city-state-card td.infobox-card-image {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.infobox-card td.infobox-card-image,
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) table.city-state-card td.infobox-card-image {
   background: #1f2937;
   color: #e5e7eb;
   border-top-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night .city-state-grid { color: #e5e7eb; }
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .city-state-grid { color: #e5e7eb; }
 
-:root.skin-theme-clientpref-night .site-banner {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .site-banner {
   background: #1e293b;
   color: #e5e7eb;
   border-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night .portal-col {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .portal-col {
   background: #1f2937;
   color: #e5e7eb;
   border-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night .portal-col-title {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .portal-col-title {
   background: linear-gradient(to bottom, #2b3a4f, #1a2432);
 }
 
 /* Light-mode label gray lacks contrast on the dark panel. */
-:root.skin-theme-clientpref-night .portal-group-label {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .portal-group-label {
   color: #9ab3cc;
 }
 
-:root.skin-theme-clientpref-night .portal-group + .portal-group {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .portal-group + .portal-group {
   border-top-color: #374151;
 }
 
-:root.skin-theme-clientpref-night .navbox {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .navbox {
   background: #1f2937;
   color: #e5e7eb;
   border-color: #4b5563;
 }
 
-:root.skin-theme-clientpref-night .navbox-title {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .navbox-title {
   background: #1e293b;
 }
 
-:root.skin-theme-clientpref-night .navbox-group {
+:root.skin-theme-clientpref-night body:is(.skin-vector-2022, .skin-minerva) .navbox-group {
   background: #263445;
   color: #e5e7eb;
 }
 
 /* Automatic appearance follows the OS without affecting forced day mode. */
 @media screen and (prefers-color-scheme: dark) {
-  :root.skin-theme-clientpref-os table th.infobox-card-header a:any-link,
-  :root.skin-theme-clientpref-os table th.infobox-quest-header a:any-link { color: #cfe6ff; }
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table th.infobox-card-header a:any-link,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table th.infobox-quest-header a:any-link { color: #cfe6ff; }
 
-  :root.skin-theme-clientpref-os table.xiv-table tr {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.xiv-table tr {
     background-color: #1f2937 !important;
     color: #e5e7eb !important;
   }
 
-  :root.skin-theme-clientpref-os table.xiv-table th,
-  :root.skin-theme-clientpref-os table tr.bg-header,
-  :root.skin-theme-clientpref-os .bg-header {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.xiv-table th,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table tr.bg-header,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .bg-header {
     background-color: #263445 !important;
     color: #e5e7eb !important;
   }
 
-  :root.skin-theme-clientpref-os table.wikitable,
-  :root.skin-theme-clientpref-os table.standard {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.wikitable,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.standard {
     background: #1f2937;
     color: #e5e7eb;
     border-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os table.wikitable th,
-  :root.skin-theme-clientpref-os table.wikitable td,
-  :root.skin-theme-clientpref-os table.standard th,
-  :root.skin-theme-clientpref-os table.standard td {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.wikitable th,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.wikitable td,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.standard th,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.standard td {
     border-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os table.wikitable th,
-  :root.skin-theme-clientpref-os table.standard th {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.wikitable th,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.standard th {
     background: #1e293b;
   }
 
-  :root.skin-theme-clientpref-os table.infobox-quest {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest {
     background: #1f2937;
     color: #e5e7eb;
     border-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os table.infobox-quest th.infobox-quest-header,
-  :root.skin-theme-clientpref-os table.infobox-quest tr.infobox-quest-header > th,
-  :root.skin-theme-clientpref-os table.infobox-quest tr.infobox-quest-header > td {
-    background: #1e293b;
-    color: #ffffff;
-  }
-
-  :root.skin-theme-clientpref-os table.infobox-quest th.infobox-quest-header,
-  :root.skin-theme-clientpref-os table.infobox-quest td.infobox-quest-field,
-  :root.skin-theme-clientpref-os table.infobox-quest tr.infobox-quest-header > th,
-  :root.skin-theme-clientpref-os table.infobox-quest tr.infobox-quest-header > td,
-  :root.skin-theme-clientpref-os table.infobox-quest tr.infobox-quest-field > th,
-  :root.skin-theme-clientpref-os table.infobox-quest tr.infobox-quest-field > td {
-    border-top-color: #4b5563;
-  }
-
-  :root.skin-theme-clientpref-os table.infobox-card {
-    background: #1f2937;
-    color: #e5e7eb;
-    border-color: #4b5563;
-  }
-
-  :root.skin-theme-clientpref-os table.infobox-card th.infobox-card-header {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest th.infobox-quest-header,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-header > th,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-header > td {
     background: #1e293b;
     color: #ffffff;
   }
 
-  :root.skin-theme-clientpref-os table.infobox-card th.infobox-card-header,
-  :root.skin-theme-clientpref-os table.infobox-card td.infobox-card-field {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest th.infobox-quest-header,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest td.infobox-quest-field,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-header > th,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-header > td,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-field > th,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-quest tr.infobox-quest-field > td {
     border-top-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os table.infobox-card td.infobox-card-icon {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-card {
+    background: #1f2937;
+    color: #e5e7eb;
+    border-color: #4b5563;
+  }
+
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-card th.infobox-card-header {
+    background: #1e293b;
+    color: #ffffff;
+  }
+
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-card th.infobox-card-header,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-card td.infobox-card-field {
+    border-top-color: #4b5563;
+  }
+
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-card td.infobox-card-icon {
     background: #111827;
   }
 
-  :root.skin-theme-clientpref-os table.infobox-card.infobox-class,
-  :root.skin-theme-clientpref-os table.infobox-card.infobox-city-state,
-  :root.skin-theme-clientpref-os table.city-state-card {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-card.infobox-class,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-card.infobox-city-state,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.city-state-card {
     background: #1f2937;
     color: #e5e7eb;
     border-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os .infobox-card-title {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .infobox-card-title {
     background: #1e293b;
     color: #e5e7eb;
   }
 
-  :root.skin-theme-clientpref-os .infobox-card-title a:any-link { color: #cfe6ff; }
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .infobox-card-title a:any-link { color: #cfe6ff; }
 
-  :root.skin-theme-clientpref-os .infobox-card-subtitle,
-  :root.skin-theme-clientpref-os .infobox-card-guilds {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .infobox-card-subtitle,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .infobox-card-guilds {
     background: #1f2937;
     color: #e5e7eb;
   }
 
-  :root.skin-theme-clientpref-os .infobox-card-section,
-  :root.skin-theme-clientpref-os table.city-state-card td {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .infobox-card-section,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.city-state-card td {
     background: #263445;
     color: #e5e7eb;
     border-top-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os table.infobox-card td.infobox-card-image,
-  :root.skin-theme-clientpref-os table.city-state-card td.infobox-card-image {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.infobox-card td.infobox-card-image,
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) table.city-state-card td.infobox-card-image {
     background: #1f2937;
     color: #e5e7eb;
     border-top-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os .city-state-grid { color: #e5e7eb; }
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .city-state-grid { color: #e5e7eb; }
 
-  :root.skin-theme-clientpref-os .site-banner {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .site-banner {
     background: #1e293b;
     color: #e5e7eb;
     border-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os .portal-col {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .portal-col {
     background: #1f2937;
     color: #e5e7eb;
     border-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os .portal-col-title {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .portal-col-title {
     background: linear-gradient(to bottom, #2b3a4f, #1a2432);
   }
 
-  :root.skin-theme-clientpref-os .portal-group-label {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .portal-group-label {
     color: #9ab3cc;
   }
 
-  :root.skin-theme-clientpref-os .portal-group + .portal-group {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .portal-group + .portal-group {
     border-top-color: #374151;
   }
 
-  :root.skin-theme-clientpref-os .navbox {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .navbox {
     background: #1f2937;
     color: #e5e7eb;
     border-color: #4b5563;
   }
 
-  :root.skin-theme-clientpref-os .navbox-title {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .navbox-title {
     background: #1e293b;
   }
 
-  :root.skin-theme-clientpref-os .navbox-group {
+  :root.skin-theme-clientpref-os body:is(.skin-vector-2022, .skin-minerva) .navbox-group {
     background: #263445;
     color: #e5e7eb;
   }
