@@ -1,0 +1,19 @@
+<includeonly>{| class="navbox"
+|-
+| class="navbox-title" | [[Guildleves]]
+|-
+! class="navbox-group" | Regional
+| class="navbox-list" | <ul><li>[[:Category:Battlecraft Levequests|Battlecraft Levequests]]</li><li>[[:Category:Fieldcraft Levequests|Fieldcraft Levequests]]</li><li>[[:Category:Faction Levequests|Faction Levequests]]</li></ul>
+|-
+! class="navbox-group" | Local
+| class="navbox-list" | <ul><li>[[:Category:Local Levequests|Local Levequests]]</li></ul>
+|-
+! class="navbox-group" | Grand Company
+| class="navbox-list" | <ul><li>[[:Category:Grand Company Levequests|Grand Company Levequests]]</li></ul>
+|}</includeonly><noinclude>
+== Usage ==
+
+This box links the levequest lists by kind. Add
+<code><nowiki>{{Levequests}}</nowiki></code> at the end of each levequest page,
+above its categories.
+</noinclude>
