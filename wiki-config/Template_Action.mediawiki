@@ -123,18 +123,4 @@ pages. These describe observed behavior that the client tables do not record.
 Use <code>damage</code> only when neither <code>damageclass</code> nor the cast
 bar indicates whether the action deals damage. Omit it when another row
 already answers that question.
-
-== Numbered tiers ==
-
-A 1.x action upgrades through tiers under the same action. Cure has four tiers,
-Protect has three. Keep the tiers on one page: describe the base action in the
-infobox and list its tiers in a table below it.
-
-<pre>
-{| class="xiv-table altrow-blue wide-table"
-! Tier !! Level !! Cost !! Recast
-|-
-| Cure || 4 || 24 MP || 2.5
-|}
-</pre>
 </noinclude>
