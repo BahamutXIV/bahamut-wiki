@@ -7,8 +7,8 @@
 ** Battle|Battle
 ** :Category:Quests|Quests
 ** Grand Company|Grand Company
-** :Category:Levequests|Levequests
-** :Category:Dungeons|Dungeons
+** Guildleves|Guildleves
+** Dungeons|Dungeons
 ** Trials|Trials
 ** :Category:Bestiary|Bestiary
 ** :Category:NPCs|NPCs
@@ -23,12 +23,12 @@
 
 * Lore
 ** Eorzea|Eorzea
-** :Category:Deities|Deities
-** :Category:Primals|Primals
+** The Twelve|The Twelve
+** Primals|Primals
 ** :Category:Organizations|Organizations
 
 * Classes and Jobs
-** :Category:Classes|Classes
+** Classes|Classes
 ** Jobs|Jobs
 
 * Exploring Eorzea

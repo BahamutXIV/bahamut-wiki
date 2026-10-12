@@ -1,6 +1,6 @@
 <includeonly>{| class="navbox"
 |-
-| class="navbox-title" | [[:Category:Dungeons|Dungeons of Eorzea]]
+| class="navbox-title" | [[Dungeons|Dungeons of Eorzea]]
 |-
 ! class="navbox-group" | Sealed trials
 | class="navbox-list" | <ul><li>[[Dzemael Darkhold]]</li><li>[[Aurum Vale]]</li><li>[[Cutter's Cry]]</li><li>[[The Thousand Maws of Toto-Rak]]</li></ul>
