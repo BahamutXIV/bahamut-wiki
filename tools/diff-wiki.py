@@ -1,4 +1,4 @@
-"""Compare one tracked wiki configuration file with its live page."""
+"""Compare one wiki configuration file with its live page."""
 
 from __future__ import annotations
 
@@ -30,13 +30,11 @@ def main() -> int:
     if wiki.page_text_matches(live_text, repo_text):
         print(f"No diff: `{title}` matches repo source.")
         return 0
-    diff = list(
-        difflib.unified_diff(
-            live_text.splitlines(keepends=True),
-            repo_text.splitlines(keepends=True),
-            fromfile=f"wiki:{title}",
-            tofile=f"repo:{source.name}",
-        )
+    diff = difflib.unified_diff(
+        live_text.splitlines(keepends=True),
+        repo_text.splitlines(keepends=True),
+        fromfile=f"wiki:{title}",
+        tofile=f"repo:{source.name}",
     )
     print("".join(diff), end="")
     return 0

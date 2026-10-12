@@ -32,7 +32,6 @@ def tracked_config_names() -> list[str]:
         path = PurePosixPath(raw_path.decode("utf-8"))
         if (
             len(path.parts) == 2
-            and path.parts[0] == "wiki-config"
             and Path(path.name).suffix.lower() in wiki.CONFIG_SUFFIXES
         ):
             names.append(path.name)

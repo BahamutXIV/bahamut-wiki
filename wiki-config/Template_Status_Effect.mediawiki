@@ -45,7 +45,7 @@ effect it <em>grants</em> is beneficial, while one it <em>inflicts</em> is
 detrimental.
 
 Include the unit in <code>duration</code>, such as "30 seconds" or "10 minutes".
-Leave it blank for an effect that lasts until removed.
+Use "Until removed" for an indefinite effect. Leave it blank when unknown.
 
 <code>actions</code> and <code>items</code> list what applies the effect. The
 client tables do not record these relationships. Use the 1.x reference when

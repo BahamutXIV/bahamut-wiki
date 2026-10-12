@@ -105,7 +105,7 @@ can spend MP, TP, or HP, while some have no cost. Enter only numbers for
 distance to the target. Radius describes the area around it.
 
 <code>damageclass</code> identifies physical or magical damage.
-<code>attacktype</code> identifies Slashing, Piercing, or Blunt damage.
+<code>attacktype</code> identifies Slashing, Piercing, Blunt, or Magical damage.
 <code>element</code> gives the elemental type. An action usually has an attack
 type or an element, rarely both.
 
@@ -127,9 +127,8 @@ already answers that question.
 == Numbered tiers ==
 
 A 1.x action upgrades through tiers under the same action. Cure has nine tiers,
-Protect has seven, and 170 of the 476 actions have at least two. Keep the tiers
-on one page: describe the base action in the infobox and list its tiers in a
-table below it.
+Protect has seven. Keep the tiers on one page: describe the base action in the
+infobox and list its tiers in a table below it.
 
 <pre>
 {| class="xiv-table altrow-blue wide-table"

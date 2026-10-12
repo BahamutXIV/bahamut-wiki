@@ -36,9 +36,7 @@
 == Usage ==
 
 Use this infobox at the start of an NPC page. All fields are optional, and
-blank fields hide their rows. Its style matches [[Template:Item]],
-[[Template:Mob]], [[Template:Action]], [[Template:Status Effect]], and
-[[Template:Levequest]].
+blank fields hide their rows.
 
 <pre>
 {{NPC
@@ -61,6 +59,6 @@ race but no clan.
 <code>occupation</code> gives their role, if known.
 
 <code>zone</code>, <code>location</code>, and <code>coordinates</code> describe
-where the NPC is found. Link the zone only if its page exists. Use plain text
+where the NPC is found. Link the zone page. Use plain text
 for a smaller area without a page.
 </noinclude>

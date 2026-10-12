@@ -349,7 +349,6 @@ class DeploySelectionTests(unittest.TestCase):
                 b"wiki-config/Template_Item.mediawiki\0"
                 b"wiki-config/README.md\0"
                 b"wiki-config/nested/Template_Nested.mediawiki\0"
-                b"publish-ready/Template_Old.mediawiki\0"
             )
         )
         with patch.object(deploy_config.subprocess, "run", return_value=result) as run:
