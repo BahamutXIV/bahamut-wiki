@@ -105,7 +105,8 @@ Blank values mean unknown, never zero.
 
 File fields take a file name without the <code>File:</code> prefix.
 On a job page, set <code>base_class</code> and set <code>quests_title</code> to
-Job Quests. Jobs use up to six quest rows. Disciples of the Hand and Land use
-<code>tools</code> instead of <code>weapon</code>.
+Job Quests, and leave the guild fields blank. Jobs use up to six quest rows.
+Disciples of the Hand and Land use <code>tools</code> instead of
+<code>weapon</code>.
 Keep <code><nowiki>{{Classes}}</nowiki></code> at the end of class pages, above categories.
 </noinclude>
