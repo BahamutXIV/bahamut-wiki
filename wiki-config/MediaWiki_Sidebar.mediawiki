@@ -2,11 +2,13 @@
 ** Getting Started|Getting Started
 ** Controls|Controls
 ** Character Creation|Character Creation
-** Grand Company|Grand Company
 
 * Gameplay
 ** Battle|Battle
+** Classes|Classes
+** Jobs|Jobs
 ** :Category:Quests|Quests
+** Grand Company|Grand Company
 ** Guildleves|Guildleves
 ** Dungeons|Dungeons
 ** Trials|Trials
@@ -26,10 +28,6 @@
 ** The Twelve|The Twelve
 ** Primals|Primals
 ** :Category:Organizations|Organizations
-
-* Classes and Jobs
-** Classes|Classes
-** Jobs|Jobs
 
 * Exploring Eorzea
 ** :Category:City-States|City-States

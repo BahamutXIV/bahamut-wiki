@@ -34,11 +34,12 @@ describes which source files belong here.
 
 `wiki-config/MediaWiki_Sidebar.mediawiki` defines the sidebar. Its sections
 follow the Main Page cards in the same order: Adventurer's Guide, Gameplay,
-Economy, Lore, Classes and Jobs, Exploring Eorzea, and Wiki Community. Each
-section lists the main pages and categories of its card. The one exception is
-Quests: the Main Page shows it in the Adventurer's Guide card, while the
-sidebar lists it under Gameplay. Change the sidebar and the Main Page
-together. Category links need a leading colon to link to the
+Economy, Lore, Exploring Eorzea, and Wiki Community. Each section lists the
+main pages and categories of its card, with three exceptions. The Classes and
+Jobs card has no sidebar section; Classes and Jobs are listed under Gameplay.
+Quests sits in the Adventurer's Guide card and Grand Company in its
+Characters group, while the sidebar lists both under Gameplay. Change the
+sidebar and the Main Page together. Category links need a leading colon to link to the
 category without categorizing the interface page.
 
 Navigation links a topic's article when one exists and otherwise links its
