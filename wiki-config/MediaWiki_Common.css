@@ -398,7 +398,7 @@ table.city-state-card strong { font-size: 120%; }
 
 .portal-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(max(230px, calc((100% - 30px) / 4)), 1fr));
   gap: 10px;
   align-items: start;
   margin: 1em 0;
