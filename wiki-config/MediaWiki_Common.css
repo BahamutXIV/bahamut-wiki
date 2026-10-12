@@ -374,8 +374,8 @@ table.city-state-card strong { font-size: 120%; }
 
 /* === Main Page banner === */
 
-/* The banner shares the portal grid's width cap so both stay centered and
- * aligned on wide screens.
+/* The banner shares the portal grid's width cap so both start at the
+ * content edge and stay aligned on wide screens.
  */
 .site-banner {
   box-sizing: border-box;
@@ -384,7 +384,7 @@ table.city-state-card strong { font-size: 120%; }
   background: #edf4fb;
   color: #0f172a;
   padding: 1.5em;
-  margin: 0 auto 1em;
+  margin: 0 0 1em;
   text-align: center;
 }
 
@@ -409,7 +409,7 @@ table.city-state-card strong { font-size: 120%; }
   gap: 10px;
   align-items: start;
   max-width: 1310px;
-  margin: 1em auto;
+  margin: 1em 0;
 }
 
 .portal-col {

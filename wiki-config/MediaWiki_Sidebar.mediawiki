@@ -1,4 +1,4 @@
-* Player Guide
+* Adventurer's Guide
 ** Getting Started|Getting Started
 ** Controls|Controls
 ** Character Creation|Character Creation
