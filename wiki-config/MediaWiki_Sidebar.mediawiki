@@ -2,11 +2,11 @@
 ** Getting Started|Getting Started
 ** Controls|Controls
 ** Character Creation|Character Creation
+** Grand Company|Grand Company
 
 * Gameplay
 ** Battle|Battle
 ** :Category:Quests|Quests
-** Grand Company|Grand Company
 ** Guildleves|Guildleves
 ** Dungeons|Dungeons
 ** Trials|Trials
