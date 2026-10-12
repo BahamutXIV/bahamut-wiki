@@ -423,11 +423,13 @@ table.city-state-card strong { font-size: 120%; }
   color: #ffffff;
   font-weight: 700;
   font-size: 1.02em;
+  text-align: center;
   letter-spacing: 0.02em;
   padding: 0.35em 0.7em;
 }
 
-.portal-group { padding: 0.4em 0.7em; }
+/* Centered titles, labels and links balance short names across wide cards. */
+.portal-group { padding: 0.4em 0.7em; text-align: center; }
 .portal-group + .portal-group { border-top: 1px solid #eef2f7; }
 
 .portal-group-label {
@@ -457,6 +459,7 @@ table.city-state-card strong { font-size: 120%; }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.2em 0.5em;
+  justify-items: center;
 }
 .portal-links li { margin: 0; }
 
@@ -467,6 +470,15 @@ table.city-state-card strong { font-size: 120%; }
   gap: 0.3em;
 }
 .portal-icon-grid li > :first-child { flex-shrink: 0; }
+
+/* Icon grids keep fixed-width columns centered as a block, so the icons line
+ * up across groups instead of following each name's length.
+ */
+.portal-icon-grid ul {
+  grid-template-columns: repeat(2, minmax(0, 10em));
+  justify-content: center;
+  justify-items: start;
+}
 
 /* Topic templates use MediaWiki's .navbox markup. Shared styles keep these
  * navigation bars consistent wherever a template is included.
