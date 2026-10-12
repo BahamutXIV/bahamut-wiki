@@ -1,9 +1,3 @@
-* navigation
-** mainpage|mainpage-description
-** Special:RecentChanges|Recent changes
-** Special:Random|Random page
-** Special:SpecialPages|Special pages
-
 * Content
 ** :Category:Classes|Classes
 ** :Category:Jobs|Jobs
