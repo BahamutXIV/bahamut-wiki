@@ -174,8 +174,8 @@ table.infobox-card {
 }
 
 /* Start sections below the summary on articles built around tables. */
-.mw-parser-output:has(.infobox-mob, .infobox-attribute, .infobox-zone) > .mw-heading2,
-.mw-parser-output:has(.infobox-mob, .infobox-attribute, .infobox-zone) > h2 {
+.mw-parser-output:has(.infobox-mob, .infobox-attribute) > .mw-heading2,
+.mw-parser-output:has(.infobox-mob, .infobox-attribute) > h2 {
   clear: left;
 }
 
@@ -264,6 +264,20 @@ body.skin-minerva table.infobox-card.infobox-zone {
   width: 300px;
   max-width: 100%;
   table-layout: fixed;
+}
+
+/* Picture cards float right on wide screens so section tables, whose
+ * .wide-table clears only left floats, start beside the card instead of
+ * below it. Narrow screens keep the stacked layout above.
+ */
+@media (min-width: 801px) {
+  table.infobox-card.infobox-class,
+  table.infobox-card.infobox-city-state,
+  table.infobox-card.infobox-zone {
+    float: right;
+    clear: right;
+    margin: 0 0 1em 1.5em;
+  }
 }
 
 .infobox-card-title {

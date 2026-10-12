@@ -51,8 +51,8 @@ unknown, never zero. Their documentation is part of the source and
 must match their behavior.
 
 Place summary templates near the start of an article. Keep the description
-short when the card already identifies the subject. On monster, attribute,
-and zone pages, put section headings and tables below the summary. Place recipe tables
+short when the card already identifies the subject. On monster and attribute
+pages, put section headings and tables below the summary. Place recipe tables
 under Crafting, or Acquisition/Crafting when the page describes several ways
 to obtain something. Omit empty sections.
 
