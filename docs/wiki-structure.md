@@ -32,14 +32,23 @@ describes which source files belong here.
 
 ## Navigation
 
-`wiki-config/MediaWiki_Sidebar.mediawiki` defines the sidebar. It starts with
-MediaWiki's native navigation group, followed by Content and World. Category
-links need a leading colon to link to the category without categorizing the
-interface page. `Trials` links to a mainspace page.
+`wiki-config/MediaWiki_Sidebar.mediawiki` defines the sidebar. Its sections
+follow the Main Page cards in the same order: Player Guide, Gameplay, Economy,
+Lore, Classes and Jobs, Exploring Eorzea, and Wiki Community. Each section
+lists the main pages and categories of its card. Change the sidebar and the
+Main Page together. Category links need a leading colon to link to the
+category without categorizing the interface page.
 
-Sidebar labels must match their targets and link only to existing pages.
-Leave planned pages out of navigation. Keep navigation focused on
-Final Fantasy XIV 1.x.
+Navigation links a topic's article when one exists and otherwise links its
+category directly. Plain titles do not redirect to categories. Labels must
+match their targets and link only to existing pages. Leave planned pages out
+of navigation. Keep navigation focused on Final Fantasy XIV 1.x.
+
+Categories are lists: a short introduction followed by grouped subcategories.
+Explanatory text belongs in an article that the category links to. Items are
+filed under the client's own item categories, which are grouped under
+Equipment, Materia, Crafting Materials, Food and Medicine, Fishing Tackle,
+and Currency in Category:Items.
 
 Console Games Wiki provided a reference for navigation and category structure,
 not game facts or prose.

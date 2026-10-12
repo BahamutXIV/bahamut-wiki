@@ -1,6 +1,6 @@
 <includeonly>{| class="navbox"
 |-
-| class="navbox-title" | [[:Category:Grand Company|Grand Companies]]
+| class="navbox-title" | [[:Category:Grand Companies|Grand Companies]]
 |-
 ! class="navbox-group" | Companies
 | class="navbox-list" | <ul><li>[[The Maelstrom]]</li><li>[[Order of the Twin Adder]]</li><li>[[Immortal Flames]]</li></ul>

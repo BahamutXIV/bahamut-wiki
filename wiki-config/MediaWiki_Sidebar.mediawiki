@@ -1,33 +1,44 @@
 * Player Guide
 ** Getting Started|Getting Started
+** Controls|Controls
 ** Character Creation|Character Creation
-** :Category:Quests|Quests
-
-* Classes and Jobs
-** :Category:Classes|Classes
-** :Category:Jobs|Jobs
-** :Category:Crafting|Crafting
-** :Category:Gathering|Gathering
 
 * Gameplay
 ** Battle|Battle
+** :Category:Quests|Quests
+** Grand Company|Grand Company
 ** :Category:Levequests|Levequests
 ** :Category:Dungeons|Dungeons
 ** Trials|Trials
 ** :Category:Bestiary|Bestiary
+** :Category:NPCs|NPCs
 
 * Economy
 ** :Category:Items|Items
-** :Category:Merchants|Merchants
+** :Category:Equipment|Equipment
 ** Market Ward|Market Ward
-
-* Exploring Eorzea
-** :Category:City-States|City States
-** :Category:Regions|Regions
-** :Category:Zones|Zones
-** :Category:NPCs|NPCs
+** :Category:Merchants|Merchants
+** :Category:Crafting|Crafting
+** :Category:Gathering|Gathering
 
 * Lore
 ** Eorzea|Eorzea
-** :Category:Deities|The Twelve
+** :Category:Deities|Deities
+** :Category:Primals|Primals
 ** :Category:Organizations|Organizations
+
+* Classes and Jobs
+** :Category:Classes|Classes
+** :Category:Jobs|Jobs
+
+* Exploring Eorzea
+** :Category:City-States|City-States
+** :Category:Regions|Regions
+** :Category:Zones|Zones
+** :Category:Landmarks|Landmarks
+
+* Wiki Community
+** Special:RecentChanges|Recent changes
+** Special:NewPages|New pages
+** Special:Categories|All categories
+** Special:SpecialPages|Special pages
