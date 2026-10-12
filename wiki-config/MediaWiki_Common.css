@@ -374,12 +374,9 @@ table.city-state-card strong { font-size: 120%; }
 
 /* === Main Page banner === */
 
-/* The banner shares the portal grid's width cap so both start at the
- * content edge and stay aligned on wide screens.
- */
+/* The banner spans the content width so it stays aligned with the portal grid. */
 .site-banner {
   box-sizing: border-box;
-  max-width: 1310px;
   border: 1px solid #24384d;
   background: #edf4fb;
   color: #0f172a;
@@ -400,7 +397,8 @@ table.city-state-card strong { font-size: 120%; }
 }
 
 /* Main Page panels contain labeled groups of links and wrap with the page.
- * The max-width caps four cards at 320px each plus three 10px gaps.
+ * Columns are at least a quarter of the width, so at most four cards share
+ * a row and they stretch to fill wide screens.
  */
 
 .portal-grid {
@@ -408,7 +406,6 @@ table.city-state-card strong { font-size: 120%; }
   grid-template-columns: repeat(auto-fit, minmax(max(230px, calc((100% - 30px) / 4)), 1fr));
   gap: 10px;
   align-items: start;
-  max-width: 1310px;
   margin: 1em 0;
 }
 
