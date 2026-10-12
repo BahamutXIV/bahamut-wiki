@@ -7,8 +7,12 @@
 {{#if:{{{image|}}}|
 {{!}} colspan="2" class="infobox-card-image" {{!}} [[File:{{{image}}}|300px|alt={{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }}]]}}
 |-
-{{#if:{{{role|}}}{{{weapon|}}}|
+{{#if:{{{base_class|}}}{{{role|}}}{{{weapon|}}}{{{tools|}}}|
 ! colspan="2" class="infobox-card-section" {{!}} Info}}
+|-
+{{#if:{{{base_class|}}}|
+!class="infobox-card-header"{{!}} Base Class
+{{!}}class="infobox-card-field"{{!}} {{{base_class}}}}}
 |-
 {{#if:{{{role|}}}|
 !class="infobox-card-header"{{!}} Role
@@ -17,6 +21,10 @@
 {{#if:{{{weapon|}}}|
 !class="infobox-card-header"{{!}} Weapon
 {{!}}class="infobox-card-field"{{!}} {{{weapon}}}}}
+|-
+{{#if:{{{tools|}}}|
+!class="infobox-card-header"{{!}} Tools
+{{!}}class="infobox-card-field"{{!}} {{{tools}}}}}
 |-
 {{#if:{{{guild_image|}}}{{{city_state|}}}{{{npc|}}}|
 ! colspan="2" class="infobox-card-section" {{!}} Guild}}
@@ -32,8 +40,8 @@
 !class="infobox-card-header"{{!}} NPC
 {{!}}class="infobox-card-field"{{!}} {{{npc}}}}}
 |-
-{{#if:{{{quest1|}}}{{{quest2|}}}{{{quest3|}}}|
-! colspan="2" class="infobox-card-section" {{!}} Class Quests}}
+{{#if:{{{quest1|}}}{{{quest2|}}}{{{quest3|}}}{{{quest4|}}}{{{quest5|}}}{{{quest6|}}}|
+! colspan="2" class="infobox-card-section" {{!}} {{#if:{{{quests_title|}}}|{{{quests_title}}}|Class Quests}}}}
 |-
 {{#if:{{{quest1|}}}|
 !class="infobox-card-header"{{!}} {{#if:{{{quest1_level|}}}|Level {{{quest1_level}}}|Quest}}
@@ -46,6 +54,18 @@
 {{#if:{{{quest3|}}}|
 !class="infobox-card-header"{{!}} {{#if:{{{quest3_level|}}}|Level {{{quest3_level}}}|Quest}}
 {{!}}class="infobox-card-field"{{!}} {{{quest3}}}}}
+|-
+{{#if:{{{quest4|}}}|
+!class="infobox-card-header"{{!}} {{#if:{{{quest4_level|}}}|Level {{{quest4_level}}}|Quest}}
+{{!}}class="infobox-card-field"{{!}} {{{quest4}}}}}
+|-
+{{#if:{{{quest5|}}}|
+!class="infobox-card-header"{{!}} {{#if:{{{quest5_level|}}}|Level {{{quest5_level}}}|Quest}}
+{{!}}class="infobox-card-field"{{!}} {{{quest5}}}}}
+|-
+{{#if:{{{quest6|}}}|
+!class="infobox-card-header"{{!}} {{#if:{{{quest6_level|}}}|Level {{{quest6_level}}}|Quest}}
+{{!}}class="infobox-card-field"{{!}} {{{quest6}}}}}
 |-
 |}
 </includeonly><noinclude>
@@ -60,8 +80,10 @@ Blank values mean unknown, never zero.
 | name =
 | discipline =
 | image =
+| base_class =
 | role =
 | weapon =
+| tools =
 | guild_image =
 | city_state =
 | npc =
@@ -71,9 +93,19 @@ Blank values mean unknown, never zero.
 | quest2 =
 | quest3_level =
 | quest3 =
+| quests_title =
+| quest4_level =
+| quest4 =
+| quest5_level =
+| quest5 =
+| quest6_level =
+| quest6 =
 }}
 </pre>
 
 File fields take a file name without the <code>File:</code> prefix.
+On a job page, set <code>base_class</code> and set <code>quests_title</code> to
+Job Quests. Jobs use up to six quest rows. Disciples of the Hand and Land use
+<code>tools</code> instead of <code>weapon</code>.
 Keep <code><nowiki>{{Classes}}</nowiki></code> at the end of class pages, above categories.
 </noinclude>
