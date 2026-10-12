@@ -7,6 +7,24 @@
 |-
 ! class="navbox-group" | Regions
 | class="navbox-list" | <ul><li>[[Thanalan]]</li><li>[[The Black Shroud]]</li><li>[[La Noscea]]</li><li>[[Coerthas]]</li><li>[[Mor Dhona]]</li></ul>
+{{#switch:{{{region|}}}
+|The Black Shroud=
+{{!}}-
+! class="navbox-group" {{!}} The Black Shroud
+{{!}} class="navbox-list" {{!}} <ul><li>[[Central Shroud]]</li><li>[[East Shroud]]</li><li>[[North Shroud]]</li><li>[[South Shroud]]</li><li>[[West Shroud]]</li></ul>
+|Thanalan=
+{{!}}-
+! class="navbox-group" {{!}} Thanalan
+{{!}} class="navbox-list" {{!}} <ul><li>[[Central Thanalan]]</li><li>[[Eastern Thanalan]]</li><li>[[Northern Thanalan]]</li><li>[[Southern Thanalan]]</li><li>[[Western Thanalan]]</li></ul>
+|La Noscea=
+{{!}}-
+! class="navbox-group" {{!}} La Noscea
+{{!}} class="navbox-list" {{!}} <ul><li>[[Lower La Noscea]]</li><li>[[Upper La Noscea]]</li><li>[[Eastern La Noscea]]</li><li>[[Western La Noscea]]</li></ul>
+|Coerthas=
+{{!}}-
+! class="navbox-group" {{!}} Coerthas
+{{!}} class="navbox-list" {{!}} <ul><li>[[Coerthas Central Highlands]]</li><li>[[Coerthas Central Lowlands]]</li><li>[[Coerthas Eastern Highlands]]</li><li>[[Coerthas Eastern Lowlands]]</li><li>[[Coerthas Western Highlands]]</li></ul>
+}}
 |-
 ! class="navbox-group" | Browse
 | class="navbox-list" | <ul><li>[[:Category:Zones|Zones]]</li><li>[[:Category:Landmarks|Landmarks and camps]]</li></ul>
@@ -17,4 +35,9 @@ This box links Eorzea's city-states and regions, plus the zone and landmark
 indexes. Place <code><nowiki>{{Regions}}</nowiki></code> at the end of each
 city-state, region, zone, camp, or landmark page, above its categories. Put
 links to nearby places and the containing area in the article text.
+
+On a zone, camp, or landmark page, add <code>region</code> to list that
+region's zones, for example
+<code><nowiki>{{Regions|region=The Black Shroud}}</nowiki></code>. Accepted
+values are The Black Shroud, Thanalan, La Noscea, and Coerthas.
 </noinclude>

@@ -20,6 +20,10 @@
 !class="infobox-card-header"{{!}} Occupation
 {{!}}class="infobox-card-field"{{!}} {{{occupation}}}}}
 |-
+{{#if:{{{services|}}}|
+!class="infobox-card-header"{{!}} Services
+{{!}}class="infobox-card-field"{{!}} {{{services}}}}}
+|-
 {{#if:{{{zone|}}}|
 !class="infobox-card-header"{{!}} Zone
 {{!}}class="infobox-card-field"{{!}} {{{zone}}}}}
@@ -45,6 +49,7 @@ blank fields hide their rows.
 | gender =
 | affiliation =
 | occupation =
+| services =
 | zone =
 | location =
 | coordinates =
@@ -57,6 +62,11 @@ race but no clan.
 
 <code>affiliation</code> names the city-state or nation the NPC serves.
 <code>occupation</code> gives their role, if known.
+
+<code>services</code> lists what the NPC provides, such as Merchant,
+Guildleves, or Retainers. Describe the services in a
+<code>== Services ==</code> section after the lead and before background or
+dialogue. A merchant's goods table goes in that section.
 
 <code>zone</code>, <code>location</code>, and <code>coordinates</code> describe
 where the NPC is found. Link the zone page. Use plain text

@@ -1,0 +1,33 @@
+<includeonly>{| class="city-state-card"
+{{#if:{{{picture|}}}|{{!}}-
+{{!}} class="infobox-card-image" {{!}} [[File:{{{picture}}}|300px|alt={{{name|}}}]]}}
+{{#if:{{{flag|}}}{{{name|}}}{{{region|}}}|{{!}}-
+{{!}} <div>{{#if:{{{flag|}}}|[[File:{{{flag}}}|64px|alt={{{name|}}} flag]]}}<div>{{#if:{{{name|}}}|<strong>[[{{{name}}}]]</strong>}}{{#if:{{{region|}}}|{{#if:{{{name|}}}|<br />}}'''Home Region:''' {{{region}}}}}</div></div>}}
+|}
+</includeonly><noinclude>
+== Usage ==
+
+Place this card inside a <code>city-state-grid</code> div on an overview page.
+All fields are optional, and blank fields hide their rows.
+Blank values mean unknown, never zero.
+
+<pre>
+<div class="city-state-grid">
+{{City-State Card
+| name = Limsa Lominsa
+| picture = Limsa_Lominsa_Picture.png
+| flag = Limsa_Lominsa_Flag.png
+| region = [[La Noscea]]
+}}
+{{City-State Card
+| name = Gridania
+| picture = Gridania_Picture.png
+| flag = Gridania_Flag.png
+| region = [[The Black Shroud]]
+}}
+</div>
+</pre>
+
+Set <code>name</code> to the city-state page name and supply any links in <code>region</code>.
+File fields take a file name without the <code>File:</code> prefix.
+</noinclude>

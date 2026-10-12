@@ -1,0 +1,73 @@
+<includeonly>{| class="infobox-card infobox-zone"
+{{#if:{{{image|}}}|{{!}}-
+{{!}} colspan="2" class="infobox-card-image" {{!}} [[File:{{{image}}}|300px|alt={{PAGENAME}}]]}}
+|-
+{{#if:{{{region|}}}|
+!class="infobox-card-header"{{!}} Region
+{{!}}class="infobox-card-field"{{!}} {{{region}}}}}
+|-
+{{#if:{{{type|}}}|
+!class="infobox-card-header"{{!}} Type
+{{!}}class="infobox-card-field"{{!}} {{{type}}}}}
+|-
+{{#if:{{{levels|}}}|
+!class="infobox-card-header"{{!}} Levels
+{{!}}class="infobox-card-field"{{!}} {{{levels}}}}}
+|-
+{{#if:{{{camps|}}}|
+!class="infobox-card-header"{{!}} Camps
+{{!}}class="infobox-card-field"{{!}} {{{camps}}}}}
+|-
+{{#if:{{{gates|}}}|
+!class="infobox-card-header"{{!}} Aetherial Gates
+{{!}}class="infobox-card-field"{{!}} {{{gates}}}}}
+|-
+{{#if:{{{connections|}}}|
+!class="infobox-card-header"{{!}} Connections
+{{!}}class="infobox-card-field"{{!}} {{{connections}}}}}
+|-
+{{#if:{{{weather|}}}|
+!class="infobox-card-header"{{!}} Weather
+{{!}}class="infobox-card-field"{{!}} {{{weather}}}}}
+|-
+{{#if:{{{music|}}}|
+!class="infobox-card-header"{{!}} Music
+{{!}}class="infobox-card-field"{{!}} {{{music}}}}}
+|}
+</includeonly><noinclude>
+== Usage ==
+
+Use this infobox at the start of a zone page. All fields are optional, and
+blank fields hide their rows. Blank means unknown, never zero.
+
+<pre>
+{{Zone
+| image =
+| region =
+| type =
+| levels =
+| camps =
+| gates =
+| connections =
+| weather =
+| music =
+}}
+</pre>
+
+<code>image</code> takes a file name without the <code>File:</code> prefix.
+<code>region</code> links the containing region, such as
+<code><nowiki>[[The Black Shroud]]</nowiki></code>. <code>type</code> is Field,
+City, or Dungeon.
+
+<code>levels</code> gives the level range of the zone's monsters as a span,
+such as "1-15". <code>camps</code> and <code>gates</code> list the zone's
+aetheryte camps and aetherial gates, one link per line. <code>connections</code>
+lists the zones and cities reached by road or gate.
+
+== Page layout ==
+
+Put the following sections below the lead, in this order, and omit any that
+would be empty: Camps, Connections, Services, Monsters, Quests. List NPCs by
+service in a table. Keep <code><nowiki>{{Regions}}</nowiki></code> at the end
+above the categories.
+</noinclude>

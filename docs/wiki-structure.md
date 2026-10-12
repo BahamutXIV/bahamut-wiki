@@ -51,19 +51,21 @@ unknown, never zero. Their documentation is part of the source and
 must match their behavior.
 
 Place summary templates near the start of an article. Keep the description
-short when the card already identifies the subject. On monster and attribute
-pages, put section headings and tables below the summary. Place recipe tables
+short when the card already identifies the subject. On monster, attribute,
+and zone pages, put section headings and tables below the summary. Place recipe tables
 under Crafting, or Acquisition/Crafting when the page describes several ways
 to obtain something. Omit empty sections.
 
 On quest pages, put requirements, rewards, and chain navigation above the
 Walkthrough, Journal, and Dialogue tabs. Open Walkthrough by default. Put NPC
 services and levequest objectives before long background or dialogue sections.
+Zone and city-state pages list NPCs by service in a table.
 
 Put class, dungeon, company, race, and geography navigation at the end of an
 article, above its categories. Geography navigation links to major places and
-categories. Keep links to containing areas and lists of nearby places in their articles
-rather than repeating a full geography directory on every landmark.
+categories. On zone, camp, and landmark pages it may also list the zones of
+the containing region. Keep other nearby places and the containing area in
+the article text rather than repeating a full geography directory.
 
 ## Branding
 

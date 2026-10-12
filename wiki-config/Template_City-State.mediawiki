@@ -1,0 +1,92 @@
+<includeonly>{| class="infobox-card infobox-city-state"
+! colspan="2" class="infobox-card-title" | {{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }}
+|-
+{{#if:{{{subtitle|}}}|
+{{!}} colspan="2" class="infobox-card-subtitle" {{!}} {{{subtitle}}}}}
+|-
+{{#if:{{{flag|}}}|
+{{!}} colspan="2" class="infobox-card-image" {{!}} [[File:{{{flag}}}|160px|alt={{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }} flag]]}}
+|-
+{{#if:{{{guild1|}}}{{{guild2|}}}{{{guild3|}}}{{{guild4|}}}{{{guild5|}}}{{{guild6|}}}{{{guild7|}}}{{{guild8|}}}|
+! colspan="2" class="infobox-card-section" {{!}} Guilds
+{{!}}-
+{{!}} colspan="2" {{!}} <div class="infobox-card-guilds">{{#if:{{{guild1|}}}|<div>[[File:{{{guild1}}} Icon.png|32px|link={{{guild1}}}|alt=]] [[{{{guild1}}}]]</div>}}{{#if:{{{guild2|}}}|<div>[[File:{{{guild2}}} Icon.png|32px|link={{{guild2}}}|alt=]] [[{{{guild2}}}]]</div>}}{{#if:{{{guild3|}}}|<div>[[File:{{{guild3}}} Icon.png|32px|link={{{guild3}}}|alt=]] [[{{{guild3}}}]]</div>}}{{#if:{{{guild4|}}}|<div>[[File:{{{guild4}}} Icon.png|32px|link={{{guild4}}}|alt=]] [[{{{guild4}}}]]</div>}}{{#if:{{{guild5|}}}|<div>[[File:{{{guild5}}} Icon.png|32px|link={{{guild5}}}|alt=]] [[{{{guild5}}}]]</div>}}{{#if:{{{guild6|}}}|<div>[[File:{{{guild6}}} Icon.png|32px|link={{{guild6}}}|alt=]] [[{{{guild6}}}]]</div>}}{{#if:{{{guild7|}}}|<div>[[File:{{{guild7}}} Icon.png|32px|link={{{guild7}}}|alt=]] [[{{{guild7}}}]]</div>}}{{#if:{{{guild8|}}}|<div>[[File:{{{guild8}}} Icon.png|32px|link={{{guild8}}}|alt=]] [[{{{guild8}}}]]</div>}}</div>}}
+|-
+{{#if:{{{image|}}}{{{landmass|}}}{{{region|}}}{{{areas|}}}{{{travel|}}}|
+! colspan="2" class="infobox-card-section" {{!}} Location}}
+|-
+{{#if:{{{image|}}}|
+{{!}} colspan="2" class="infobox-card-image" {{!}} [[File:{{{image}}}|300px|alt={{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }}]]}}
+|-
+{{#if:{{{landmass|}}}|
+!class="infobox-card-header"{{!}} Landmass
+{{!}}class="infobox-card-field"{{!}} {{{landmass}}}}}
+|-
+{{#if:{{{region|}}}|
+!class="infobox-card-header"{{!}} Region
+{{!}}class="infobox-card-field"{{!}} {{{region}}}}}
+|-
+{{#if:{{{areas|}}}|
+!class="infobox-card-header"{{!}} Areas
+{{!}}class="infobox-card-field"{{!}} {{{areas}}}}}
+|-
+{{#if:{{{travel|}}}|
+!class="infobox-card-header"{{!}} Travel
+{{!}}class="infobox-card-field"{{!}} {{{travel}}}}}
+|-
+{{#if:{{{map|}}}|
+! colspan="2" class="infobox-card-section" {{!}} Map}}
+|-
+{{#if:{{{map|}}}|
+{{!}} colspan="2" class="infobox-card-image" {{!}} [[File:{{{map}}}|300px|alt={{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }} map]]}}
+|-
+{{#if:{{{government_image|}}}{{{leadership|}}}{{{grand_company|}}}|
+! colspan="2" class="infobox-card-section" {{!}} Government}}
+|-
+{{#if:{{{government_image|}}}|
+{{!}} colspan="2" class="infobox-card-image" {{!}} [[File:{{{government_image}}}|300px|alt={{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }} government]]}}
+|-
+{{#if:{{{leadership|}}}|
+!class="infobox-card-header"{{!}} Leadership
+{{!}}class="infobox-card-field"{{!}} {{{leadership}}}}}
+|-
+{{#if:{{{grand_company|}}}|
+!class="infobox-card-header"{{!}} Grand Company
+{{!}}class="infobox-card-field"{{!}} {{{grand_company}}}}}
+|-
+|}
+</includeonly><noinclude>
+== Usage ==
+
+Place this infobox at the start of a city-state page.
+All fields are optional, and blank fields hide their rows.
+Blank values mean unknown, never zero.
+
+<pre>
+{{City-State
+| name =
+| subtitle =
+| flag =
+| guild1 =
+| guild2 =
+| guild3 =
+| guild4 =
+| guild5 =
+| guild6 =
+| guild7 =
+| guild8 =
+| image =
+| landmass =
+| region =
+| areas =
+| travel =
+| map =
+| government_image =
+| leadership =
+| grand_company =
+}}
+</pre>
+
+File fields take a file name without the <code>File:</code> prefix; guild fields take class page names.
+Keep <code><nowiki>{{Regions}}</nowiki></code> at the end of city-state pages, above categories.
+</noinclude>

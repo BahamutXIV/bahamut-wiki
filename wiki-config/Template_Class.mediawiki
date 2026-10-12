@@ -1,0 +1,79 @@
+<includeonly>{| class="infobox-card infobox-class"
+! colspan="2" class="infobox-card-title" | {{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }}
+|-
+{{#if:{{{discipline|}}}|
+{{!}} colspan="2" class="infobox-card-subtitle" {{!}} {{{discipline}}}}}
+|-
+{{#if:{{{image|}}}|
+{{!}} colspan="2" class="infobox-card-image" {{!}} [[File:{{{image}}}|300px|alt={{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }}]]}}
+|-
+{{#if:{{{role|}}}{{{weapon|}}}|
+! colspan="2" class="infobox-card-section" {{!}} Info}}
+|-
+{{#if:{{{role|}}}|
+!class="infobox-card-header"{{!}} Role
+{{!}}class="infobox-card-field"{{!}} {{{role}}}}}
+|-
+{{#if:{{{weapon|}}}|
+!class="infobox-card-header"{{!}} Weapon
+{{!}}class="infobox-card-field"{{!}} {{{weapon}}}}}
+|-
+{{#if:{{{guild_image|}}}{{{city_state|}}}{{{npc|}}}|
+! colspan="2" class="infobox-card-section" {{!}} Guild}}
+|-
+{{#if:{{{guild_image|}}}|
+{{!}} colspan="2" class="infobox-card-image" {{!}} [[File:{{{guild_image}}}|300px|alt={{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }} guild]]}}
+|-
+{{#if:{{{city_state|}}}|
+!class="infobox-card-header"{{!}} City-State
+{{!}}class="infobox-card-field"{{!}} {{{city_state}}}}}
+|-
+{{#if:{{{npc|}}}|
+!class="infobox-card-header"{{!}} NPC
+{{!}}class="infobox-card-field"{{!}} {{{npc}}}}}
+|-
+{{#if:{{{quest1|}}}{{{quest2|}}}{{{quest3|}}}|
+! colspan="2" class="infobox-card-section" {{!}} Class Quests}}
+|-
+{{#if:{{{quest1|}}}|
+!class="infobox-card-header"{{!}} {{#if:{{{quest1_level|}}}|Level {{{quest1_level}}}|Quest}}
+{{!}}class="infobox-card-field"{{!}} {{{quest1}}}}}
+|-
+{{#if:{{{quest2|}}}|
+!class="infobox-card-header"{{!}} {{#if:{{{quest2_level|}}}|Level {{{quest2_level}}}|Quest}}
+{{!}}class="infobox-card-field"{{!}} {{{quest2}}}}}
+|-
+{{#if:{{{quest3|}}}|
+!class="infobox-card-header"{{!}} {{#if:{{{quest3_level|}}}|Level {{{quest3_level}}}|Quest}}
+{{!}}class="infobox-card-field"{{!}} {{{quest3}}}}}
+|-
+|}
+</includeonly><noinclude>
+== Usage ==
+
+Place this infobox at the start of a class page.
+All fields are optional, and blank fields hide their rows.
+Blank values mean unknown, never zero.
+
+<pre>
+{{Class
+| name =
+| discipline =
+| image =
+| role =
+| weapon =
+| guild_image =
+| city_state =
+| npc =
+| quest1_level =
+| quest1 =
+| quest2_level =
+| quest2 =
+| quest3_level =
+| quest3 =
+}}
+</pre>
+
+File fields take a file name without the <code>File:</code> prefix.
+Keep <code><nowiki>{{Classes}}</nowiki></code> at the end of class pages, above categories.
+</noinclude>
