@@ -1,16 +1,33 @@
-* Content
+* Player Guide
+** Getting Started|Getting Started
+** Character Creation|Character Creation
+** :Category:Quests|Quests
+
+* Classes and Jobs
 ** :Category:Classes|Classes
 ** :Category:Jobs|Jobs
-** :Category:Quests|Quests
-** :Category:Items|Items
 ** :Category:Crafting|Crafting
 ** :Category:Gathering|Gathering
+
+* Gameplay
+** Battle|Battle
+** :Category:Levequests|Levequests
 ** :Category:Dungeons|Dungeons
 ** Trials|Trials
 ** :Category:Bestiary|Bestiary
 
-* World
+* Economy
+** :Category:Items|Items
+** :Category:Merchants|Merchants
+** Market Ward|Market Ward
+
+* Exploring Eorzea
 ** :Category:City-States|City States
+** :Category:Regions|Regions
 ** :Category:Zones|Zones
 ** :Category:NPCs|NPCs
-** :Category:Deities|Deities
+
+* Lore
+** Eorzea|Eorzea
+** :Category:Deities|The Twelve
+** :Category:Organizations|Organizations

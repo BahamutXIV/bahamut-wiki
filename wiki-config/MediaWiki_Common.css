@@ -513,6 +513,12 @@ table.city-state-card strong { font-size: 120%; }
   color: #94a3b8;
 }
 
+/* Legacy Vector hides the heading of the portlet after the logo, expecting
+ * the default untitled navigation section. This sidebar opens with a titled
+ * section.
+ */
+#p-logo + .mw-portlet .vector-menu-heading { display: block; }
+
 /* === Utilities === */
 
 /* Constrain images without requiring a wrapper class. The more specific
