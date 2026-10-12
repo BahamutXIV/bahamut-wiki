@@ -434,6 +434,23 @@ table.city-state-card strong { font-size: 120%; }
   color: #94a3b8;
 }
 
+/* Icon links sit in two aligned columns instead of wrapping inline. The
+ * smaller text keeps names such as Leatherworker on one line in a 230px panel.
+ */
+.portal-icon-grid ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.2em 0.5em;
+  font-size: 0.9em;
+}
+.portal-icon-grid li {
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+}
+.portal-icon-grid li > :first-child { flex-shrink: 0; }
+.portal-icon-grid li:not(:last-child)::after { content: none; }
+
 /* Topic templates use MediaWiki's .navbox markup. Shared styles keep these
  * navigation bars consistent wherever a template is included.
  */
