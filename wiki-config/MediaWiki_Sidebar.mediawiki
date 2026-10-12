@@ -18,8 +18,8 @@
 ** :Category:Equipment|Equipment
 ** Market Ward|Market Ward
 ** :Category:Merchants|Merchants
-** :Category:Crafting|Crafting
-** :Category:Gathering|Gathering
+** Crafting|Crafting
+** Gathering|Gathering
 
 * Lore
 ** Eorzea|Eorzea
@@ -29,7 +29,7 @@
 
 * Classes and Jobs
 ** :Category:Classes|Classes
-** :Category:Jobs|Jobs
+** Jobs|Jobs
 
 * Exploring Eorzea
 ** :Category:City-States|City-States

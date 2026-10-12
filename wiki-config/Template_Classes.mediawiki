@@ -18,7 +18,7 @@
 | class="navbox-list" | <ul><li>[[Paladin]]</li><li>[[Monk]]</li><li>[[Warrior]]</li><li>[[Dragoon]]</li><li>[[Bard]]</li><li>[[Black Mage]]</li><li>[[White Mage]]</li></ul>
 |-
 ! class="navbox-group" | See also
-| class="navbox-list" | <ul><li>[[:Category:Class Quests|Class Quests]]</li><li>[[:Category:Job Quests|Job Quests]]</li></ul>
+| class="navbox-list" | <ul><li>[[Class Quests]]</li><li>[[Job Quests]]</li></ul>
 |}</includeonly><noinclude>
 == Usage ==
 
