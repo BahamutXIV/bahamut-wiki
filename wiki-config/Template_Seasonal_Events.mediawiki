@@ -1,0 +1,16 @@
+<includeonly>{| class="navbox"
+|-
+| class="navbox-title" | [[Seasonal Events]]
+|-
+! class="navbox-group" | Festivals
+| class="navbox-list" | <ul><li>[[Valentione's Day]]</li><li>[[Little Ladies' Day]]</li><li>[[Hatching-tide]]</li><li>[[Moonfire Faire]]</li><li>[[Foundation Day]]</li><li>[[Hunter's Moon]]</li><li>[[All Saints' Wake]]</li><li>[[Starlight Celebration]]</li><li>[[Heavensturn]]</li></ul>
+|-
+! class="navbox-group" | Quests
+| class="navbox-list" | <ul><li>[[:Category:Seasonal Quests|Seasonal Quests]]</li></ul>
+|}</includeonly><noinclude>
+== Usage ==
+
+This box links the seasonal festivals in calendar order. Add
+<code><nowiki>{{Seasonal Events}}</nowiki></code> at the end of each festival
+page, above its categories.
+</noinclude>
