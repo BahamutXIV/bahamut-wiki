@@ -126,8 +126,8 @@ already answers that question.
 
 == Numbered tiers ==
 
-A 1.x action upgrades through tiers under the same action. Cure has nine tiers,
-Protect has seven. Keep the tiers on one page: describe the base action in the
+A 1.x action upgrades through tiers under the same action. Cure has four tiers,
+Protect has three. Keep the tiers on one page: describe the base action in the
 infobox and list its tiers in a table below it.
 
 <pre>
