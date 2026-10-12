@@ -4,7 +4,7 @@
 ** Character Creation|Character Creation
 
 * Gameplay
-** Battle|Battle
+** Combat|Combat
 ** Classes|Classes
 ** Jobs|Jobs
 ** :Category:Quests|Quests
