@@ -1,0 +1,16 @@
+<includeonly>{| class="navbox"
+|-
+| class="navbox-title" | [[:Category:Beast Tribes|Beast Tribes]]
+|-
+! class="navbox-group" | Tribes
+| class="navbox-list" | <ul><li>[[Amalj'aa]]</li><li>[[Ixal]]</li><li>[[Kobold]]</li><li>[[Sahagin]]</li><li>[[Sylph]]</li></ul>
+|-
+! class="navbox-group" | Bestiary
+| class="navbox-list" | <ul><li>[[:Category:Amalj'aa|Amalj'aa]]</li><li>[[:Category:Ixal|Ixal]]</li><li>[[:Category:Kobolds|Kobolds]]</li><li>[[:Category:Sylphs|Sylphs]]</li></ul>
+|}</includeonly><noinclude>
+== Usage ==
+
+This box links the beast tribes and their bestiary families. Add
+<code><nowiki>{{Beast Tribes}}</nowiki></code> at the end of each beast tribe
+page, above its categories.
+</noinclude>
