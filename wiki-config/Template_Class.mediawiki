@@ -1,5 +1,5 @@
 <includeonly>{| class="infobox-card infobox-class"
-! colspan="2" class="infobox-card-title" | {{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }}
+! colspan="2" class="infobox-card-title" | {{#ifexist:File:{{PAGENAME}}_Icon.png|<span class="infobox-card-title-icon">[[File:{{PAGENAME}}_Icon.png|32px|link=|alt=]]</span>}}{{#if:{{{name|}}}|{{{name}}}|{{PAGENAME}} }}
 |-
 {{#if:{{{discipline|}}}|
 {{!}} colspan="2" class="infobox-card-subtitle" {{!}} {{{discipline}}}}}
@@ -108,5 +108,6 @@ On a job page, set <code>base_class</code> and set <code>quests_title</code> to
 Job Quests, and leave the guild fields blank. Jobs use up to six quest rows.
 Disciples of the Hand and Land use <code>tools</code> instead of
 <code>weapon</code>.
+The title shows <code>File:<nowiki>{{PAGENAME}}</nowiki>_Icon.png</code> when that file exists.
 Keep <code><nowiki>{{Classes}}</nowiki></code> at the end of class pages, above categories.
 </noinclude>

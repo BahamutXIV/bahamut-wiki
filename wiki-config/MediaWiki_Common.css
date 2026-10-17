@@ -286,6 +286,20 @@ body.skin-minerva table.infobox-card.infobox-zone {
   padding: 10px;
   text-align: center;
   font-size: 120%;
+  position: relative;
+}
+
+/* Keep the class icon out of the text flow so it cannot grow the title bar;
+ * the padding keeps a centered title clear of it.
+ */
+.infobox-card-title:has(.infobox-card-title-icon) { padding: 10px 48px; }
+
+.infobox-card-title-icon {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 0;
 }
 
 .infobox-card-title a:link,
